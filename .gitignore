@@ -1,0 +1,9 @@
+.next
+node_modules
+test-results
+tsconfig.tsbuildinfo
+data/*.sqlite
+data/*.sqlite-*
+.env*.local
+public/uploads/ads/*
+!public/uploads/ads/.gitkeep
